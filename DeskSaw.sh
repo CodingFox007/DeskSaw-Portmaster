@@ -1,5 +1,5 @@
 #!/bin/bash
-# PORTMASTER: DeskSaw.zip, DeskSaw.sh
+# PORTMASTER: desksaw.zip, desksaw.sh
 
 # PortMaster preamble
 XDG_DATA_HOME=${XDG_DATA_HOME:-$HOME/.local/share}
@@ -17,7 +17,7 @@ source $controlfolder/control.txt
 get_controls
 
 # Adjust these to your paths and desired godot version
-GAMEDIR=/$directory/ports/DeskSaw
+GAMEDIR=/$directory/ports/desksaw
 godot_runtime="godot_4.7.1"
 godot_executable="godot471.$DEVICE_ARCH"
 pck_filename="deskSaw040LINUX.pck"
