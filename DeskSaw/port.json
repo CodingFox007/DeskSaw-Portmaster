@@ -1,0 +1,51 @@
+{
+    "version": 4,
+    "name": "desksaw.zip",
+    "items": [
+        "DeskSaw.sh",
+        "DeskSaw/"
+    ],
+    "items_opt": null,
+    "attr": {
+        "title": "DeskSaw",
+        "porter": [
+            "CodingFox007"
+        ],
+        "desc": "It's true! Experiments from hit games Casualties: Unknown and GunSaw right on your handheld!\nSpawn them, feed them, throw sawblades at them!\nOr give them the life they deserve by petting them restlessly. <3\n\nThree extra skins are included, but more can be added in the skin folder.",
+        "desc_md": null,
+        "inst": "Ready to run!",
+        "inst_md": null,
+        "genres": [
+            "puzzle"
+        ],
+        "image": {
+            "screenshot": "screenshot.png",
+            "covers": [
+                ""
+            ],
+            "thumbnail": null,
+            "video": null
+        },
+        "rtr": true,
+        "exp": false,
+        "runtime": [
+            "godot_4.7.1.squashfs",
+            "weston_pkg_0.2.squashfs"
+        ],
+        "store": [],
+        "availability": "full",
+        "reqs": [],
+        "arch": [],
+        "min_glibc": ""
+    },
+    "files": {
+        "DeskSaw.sh": "DeskSaw.sh",
+        "port.json": "DeskSaw/port.json",
+        "DeskSaw/": "DeskSaw/"
+    },
+    "status": {
+        "source": "Unknown",
+        "md5": null,
+        "status": "Installed"
+    }
+}

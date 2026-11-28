@@ -1,0 +1,1020 @@
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+OpenGL API OpenGL ES 3.2 v1.g29p1-12eac0.d6e9c0f8499d70cc285f3f0ca2ede780 - Compatibility - Using Device: ARM - Mali-G52
+WARNING: Started the engine as `root`/superuser. This is a security risk, and subsystems like audio may not work correctly.
+Set the environment variable `GODOT_SILENCE_ROOT_WARNING` to 1 to silence this warning.
+   at: setup2 (main/main.cpp:3581)
+
+PHYSICS ENGINE 2D: Rapier2D v0.8.32
+ERROR: Required virtual method RapierPhysicsServer2D::_body_set_shape_as_one_way_collision must be overridden before calling.
+   at: _gdvirtual__body_set_shape_as_one_way_collision_call (servers/physics_2d/physics_server_2d_extension.h:312)
+ERROR: Key 'minDialogueTime' is not a string! input widgets are not made for these!
+   at: push_error (core/variant/variant_utility.cpp:1023)
+   GDScript backtrace (most recent call first):
+       [0] _update_state (res://Scripts/ui/widgets/wgInput.gd:35)
+       [1] refresh (res://Scripts/ui/widgets/wgInput.gd:49)
+       [2] _ready (res://Scripts/ui/widgets/wgInput.gd:53)
+ERROR: Key 'maxDialogueTime' is not a string! input widgets are not made for these!
+   at: push_error (core/variant/variant_utility.cpp:1023)
+   GDScript backtrace (most recent call first):
+       [0] _update_state (res://Scripts/ui/widgets/wgInput.gd:35)
+       [1] refresh (res://Scripts/ui/widgets/wgInput.gd:49)
+       [2] _ready (res://Scripts/ui/widgets/wgInput.gd:53)
+ERROR: Signal 'item_selected' is already connected to given callable 'PanelContainer(wgList.gd)::_on_option_button_item_selected' in that object.
+   at: connect (core/object/object.cpp:1562)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://Scripts/ui/widgets/wgList.gd:28)
+scanned for skins. found 3
+ConsoleWindowPanel: initial resize called properly!
+loading expies...
+loading 'id2' (skin: Body)...
+Using 'user://skin/Body/' for new expie's skin
+no skin files found in user://skin/Body/
+LOADED DIALOGUE KEYS: ["EatBad", "EatGood", "EatOk", "EatReject", "Full", "HappyPassive", "LowPassive", "Passive", "THIS IS ALL PLACEHOLDERS!!! FINAL ONE WONT BE THIS BORING! IN THE MEAN TIME HAVE FUN MESSING AROUND WITH THIS", "VeryLowPassive", "beingDragged", "getUp", "getUpPet", "hungry", "lastmoments", "pet", "petOverload", "petReject", "reallySleepy", "screamBIG", "sleepy", "start", "yapCall", "yapEnd", "yapInterrupt", "yapInterruptHard", "yapProgress", "yapReject", "yapRejectResponse", "yapResponse"]
+300.0max
+900.0min
+32.1 tiredness
+0.679 123123
+loaded id2
+loading 'id3' (skin: Teacup)...
+Using 'user://skin/Teacup/' for new expie's skin
+LOADED DIALOGUE KEYS: ["EatBad", "EatGood", "EatOk", "EatReject", "Full", "HappyPassive", "LowPassive", "Passive", "THIS IS ALL PLACEHOLDERS!!! FINAL ONE WONT BE THIS BORING! IN THE MEAN TIME HAVE FUN MESSING AROUND WITH THIS", "VeryLowPassive", "beingDragged", "getUp", "getUpPet", "hungry", "lastmoments", "pet", "petOverload", "petReject", "reallySleepy", "screamBIG", "sleepy", "start", "yapCall", "yapEnd", "yapInterrupt", "yapInterruptHard", "yapProgress", "yapReject", "yapRejectResponse", "yapResponse"]
+300.0max
+900.0min
+30.3 tiredness
+0.697 123123
+loaded id3
+loading 'id4' (skin: PropellerHat)...
+Using 'user://skin/PropellerHat/' for new expie's skin
+LOADED DIALOGUE KEYS: ["EatBad", "EatGood", "EatOk", "EatReject", "Full", "HappyPassive", "LowPassive", "Passive", "THIS IS ALL PLACEHOLDERS!!! FINAL ONE WONT BE THIS BORING! IN THE MEAN TIME HAVE FUN MESSING AROUND WITH THIS", "VeryLowPassive", "beingDragged", "getUp", "getUpPet", "hungry", "lastmoments", "pet", "petOverload", "petReject", "reallySleepy", "screamBIG", "sleepy", "start", "yapCall", "yapEnd", "yapInterrupt", "yapInterruptHard", "yapProgress", "yapReject", "yapRejectResponse", "yapResponse"]
+300.0max
+900.0min
+2.85 tiredness
+0.9715 123123
+loaded id4
+Latest version:v0.3.0
+32.25 tiredness
+0.6775 123123
+30.45 tiredness
+0.6955 123123
+3.0 tiredness
+0.97 123123
+32.4 tiredness
+0.676 123123
+30.6 tiredness
+0.694 123123
+moving
+3.15 tiredness
+0.9685 123123
+idle
+moving
+idle
+moving
+idle
+32.55 tiredness
+0.6745 123123
+30.75 tiredness
+0.6925 123123
+3.3 tiredness
+0.967 123123
+moving
+idle
+moving
+idle
+moving
+32.7 tiredness
+0.673 123123
+30.9 tiredness
+0.691 123123
+3.45 tiredness
+0.9655 123123
+idle
+32.85 tiredness
+0.6715 123123
+31.05 tiredness
+0.6895 123123
+moving
+3.6 tiredness
+0.964 123123
+idle
+33.0 tiredness
+0.67 123123
+31.2 tiredness
+0.688 123123
+3.75 tiredness
+0.9625 123123
+moving
+idle
+33.15 tiredness
+0.6685 123123
+31.35 tiredness
+0.6865 123123
+3.9 tiredness
+0.961 123123
+33.3 tiredness
+0.667 123123
+31.5 tiredness
+0.685 123123
+4.05 tiredness
+0.9595 123123
+33.45 tiredness
+0.6655 123123
+31.65 tiredness
+0.6835 123123
+4.2 tiredness
+0.958 123123
+33.6 tiredness
+0.664 123123
+31.8 tiredness
+0.682 123123
+4.35 tiredness
+0.9565 123123
+moving
+idle
+33.75 tiredness
+0.6625 123123
+31.95 tiredness
+0.6805 123123
+4.5 tiredness
+0.955 123123
+33.9 tiredness
+0.661 123123
+32.1 tiredness
+0.679 123123
+4.65 tiredness
+0.9535 123123
+moving
+moving
+idle
+idle
+moving
+34.05 tiredness
+0.6595 123123
+32.25 tiredness
+0.6775 123123
+4.8 tiredness
+0.952 123123
+idle
+34.2 tiredness
+0.658 123123
+32.4 tiredness
+0.676 123123
+4.95 tiredness
+0.9505 123123
+34.35 tiredness
+0.6565 123123
+32.55 tiredness
+0.6745 123123
+moving
+5.1 tiredness
+0.949 123123
+moving
+idle
+idle
+moving
+idle
+34.5 tiredness
+0.655 123123
+32.7 tiredness
+0.673 123123
+5.25 tiredness
+0.9475 123123
+moving
+idle
+moving
+idle
+moving
+34.65 tiredness
+0.6535 123123
+32.85 tiredness
+0.6715 123123
+5.4 tiredness
+0.946 123123
+resting
+34.8 tiredness
+0.652 123123
+33.0 tiredness
+0.67 123123
+moving
+5.55 tiredness
+0.9445 123123
+moving
+resting
+idle
+34.95 tiredness
+0.6505 123123
+33.15 tiredness
+0.6685 123123
+5.7 tiredness
+0.943 123123
+moving
+idle
+35.1 tiredness
+0.649 123123
+33.3 tiredness
+0.667 123123
+5.85 tiredness
+0.9415 123123
+35.25 tiredness
+0.6475 123123
+33.45 tiredness
+0.6655 123123
+6.0 tiredness
+0.94 123123
+moving
+idle
+35.4 tiredness
+0.646 123123
+33.6 tiredness
+0.664 123123
+6.15 tiredness
+0.9385 123123
+moving
+35.55 tiredness
+0.6445 123123
+33.75 tiredness
+0.6625 123123
+6.3 tiredness
+0.937 123123
+idle
+moving
+35.7 tiredness
+0.643 123123
+33.9 tiredness
+0.661 123123
+6.45 tiredness
+0.9355 123123
+idle
+35.85 tiredness
+0.6415 123123
+34.05 tiredness
+0.6595 123123
+6.6 tiredness
+0.934 123123
+moving
+idle
+36.0 tiredness
+0.64 123123
+34.2 tiredness
+0.658 123123
+6.75 tiredness
+0.9325 123123
+moving
+36.15 tiredness
+0.6385 123123
+34.35 tiredness
+0.6565 123123
+6.9 tiredness
+0.931 123123
+idle
+36.3 tiredness
+0.637 123123
+34.5 tiredness
+0.655 123123
+7.05 tiredness
+0.9295 123123
+moving
+idle
+36.45 tiredness
+0.6355 123123
+34.65 tiredness
+0.6535 123123
+7.2 tiredness
+0.928 123123
+36.6 tiredness
+0.634 123123
+34.8 tiredness
+0.652 123123
+7.35 tiredness
+0.9265 123123
+moving
+idle
+36.75 tiredness
+0.6325 123123
+34.95 tiredness
+0.6505 123123
+7.5 tiredness
+0.925 123123
+moving
+idle
+36.9 tiredness
+0.631 123123
+35.1 tiredness
+0.649 123123
+7.65 tiredness
+0.9235 123123
+moving
+37.05 tiredness
+0.6295 123123
+35.25 tiredness
+0.6475 123123
+idle
+7.8 tiredness
+0.922 123123
+37.2 tiredness
+0.628 123123
+35.4 tiredness
+0.646 123123
+7.95 tiredness
+0.9205 123123
+moving
+idle
+idle
+moving
+idle
+37.35 tiredness
+0.6265 123123
+35.55 tiredness
+0.6445 123123
+8.1 tiredness
+0.919 123123
+37.5 tiredness
+0.625 123123
+35.7 tiredness
+0.643 123123
+8.25 tiredness
+0.9175 123123
+37.65 tiredness
+0.6235 123123
+35.85 tiredness
+0.6415 123123
+8.4 tiredness
+0.916 123123
+37.8 tiredness
+0.622 123123
+36.0 tiredness
+0.64 123123
+8.55 tiredness
+0.9145 123123
+moving
+idle
+37.95 tiredness
+0.6205 123123
+36.15 tiredness
+0.6385 123123
+8.7 tiredness
+0.913 123123
+moving
+idle
+moving
+38.1 tiredness
+0.619 123123
+36.3 tiredness
+0.637 123123
+idle
+8.85 tiredness
+0.9115 123123
+38.25 tiredness
+0.6175 123123
+36.45 tiredness
+0.6355 123123
+9.0 tiredness
+0.91 123123
+moving
+idle
+38.4 tiredness
+0.616 123123
+36.6 tiredness
+0.634 123123
+9.15 tiredness
+0.9085 123123
+moving
+idle
+38.55 tiredness
+0.6145 123123
+36.75 tiredness
+0.6325 123123
+9.3 tiredness
+0.907 123123
+moving
+moving
+38.7 tiredness
+0.613 123123
+36.9 tiredness
+0.631 123123
+9.45 tiredness
+0.9055 123123
+idle
+idle
+idle
+38.85 tiredness
+0.6115 123123
+37.05 tiredness
+0.6295 123123
+9.6 tiredness
+0.904 123123
+moving
+idle
+moving
+39.0 tiredness
+0.61 123123
+37.2 tiredness
+0.628 123123
+9.75 tiredness
+0.9025 123123
+idle
+moving
+moving
+idle
+39.15 tiredness
+0.6085 123123
+37.35 tiredness
+0.6265 123123
+idle
+9.9 tiredness
+0.901 123123
+moving
+idle
+39.3 tiredness
+0.607 123123
+37.5 tiredness
+0.625 123123
+10.05 tiredness
+0.8995 123123
+moving
+idle
+39.45 tiredness
+0.6055 123123
+37.65 tiredness
+0.6235 123123
+moving
+10.2 tiredness
+0.898 123123
+idle
+39.6 tiredness
+0.604 123123
+37.8 tiredness
+0.622 123123
+10.35 tiredness
+0.8965 123123
+moving
+idle
+39.75 tiredness
+0.6025 123123
+37.95 tiredness
+0.6205 123123
+10.5 tiredness
+0.895 123123
+moving
+idle
+39.9 tiredness
+0.601 123123
+38.1 tiredness
+0.619 123123
+10.65 tiredness
+0.8935 123123
+40.05 tiredness
+0.5995 123123
+38.25 tiredness
+0.6175 123123
+10.8 tiredness
+0.892 123123
+40.2 tiredness
+0.598 123123
+38.4 tiredness
+0.616 123123
+10.95 tiredness
+0.8905 123123
+moving
+idle
+40.35 tiredness
+0.5965 123123
+38.55 tiredness
+0.6145 123123
+11.1 tiredness
+0.889 123123
+moving
+idle
+40.5 tiredness
+0.595 123123
+38.7 tiredness
+0.613 123123
+11.25 tiredness
+0.8875 123123
+moving
+moving
+idle
+moving
+idle
+40.65 tiredness
+0.5935 123123
+38.85 tiredness
+0.6115 123123
+11.4 tiredness
+0.886 123123
+idle
+40.8 tiredness
+0.592 123123
+39.0 tiredness
+0.61 123123
+11.55 tiredness
+0.8845 123123
+moving
+idle
+moving
+40.95 tiredness
+0.5905 123123
+39.15 tiredness
+0.6085 123123
+11.7 tiredness
+0.883 123123
+idle
+moving
+41.1 tiredness
+0.589 123123
+39.3 tiredness
+0.607 123123
+moving
+11.85 tiredness
+0.8815 123123
+idle
+idle
+moving
+41.25 tiredness
+0.5875 123123
+39.45 tiredness
+0.6055 123123
+idle
+12.0 tiredness
+0.88 123123
+moving
+41.4 tiredness
+0.586 123123
+39.6 tiredness
+0.604 123123
+12.15 tiredness
+0.8785 123123
+pressed geofruit!
+idle
+pressed geofruit!
+moving
+pressed geofruit!
+pressed geofruit!
+41.55 tiredness
+0.5845 123123
+idle
+pressed geofruit!
+39.75 tiredness
+0.6025 123123
+12.3 tiredness
+0.877 123123
+41.7 tiredness
+0.583 123123
+39.9 tiredness
+0.601 123123
+12.45 tiredness
+0.8755 123123
+pressed geofruit!
+moving
+idle
+entered
+moving
+41.85 tiredness
+0.5815 123123
+exit
+jump
+40.05 tiredness
+0.5995 123123
+12.6 tiredness
+0.874 123123
+Falling
+moving
+idle
+moving
+jump
+Falling
+entered
+exit
+idle
+entered
+entered
+exit
+entered
+exit
+entered
+exit
+moving
+entered
+exit
+jump
+exit
+Falling
+42.0 tiredness
+0.58 123123
+idle
+Falling
+40.2 tiredness
+0.598 123123
+idle
+Falling
+12.75 tiredness
+0.8725 123123
+jump
+idle
+Falling
+jump
+idle
+jump
+idle
+Falling
+jump
+idle
+jump
+Falling
+jump
+idle
+jump
+idle
+Falling
+idle
+jump
+idle
+Falling
+idle
+Falling
+moving
+idle
+Falling
+Falling
+idle
+moving
+Falling
+Falling
+moving
+jump
+idle
+Falling
+Falling
+idle
+moving
+Falling
+jump
+Falling
+idle
+jump
+idle
+Falling
+moving
+idle
+jump
+Falling
+jump
+idle
+Falling
+idle
+Falling
+idle
+resting
+jump
+Falling
+idle
+Falling
+idle
+Falling
+idle
+Falling
+idle
+moving
+moving
+Falling
+Falling
+moving
+moving
+Falling
+jump
+moving
+moving
+Falling
+Falling
+jump
+moving
+Falling
+moving
+jump
+moving
+jump
+Falling
+idle
+Falling
+moving
+idle
+Falling
+idle
+Falling
+idle
+42.15 tiredness
+0.5785 123123
+Falling
+jump
+idle
+40.35 tiredness
+0.5965 123123
+idle
+jump
+idle
+Falling
+12.9 tiredness
+0.871 123123
+idle
+entered
+exit
+entered
+exit
+moving
+42.3 tiredness
+0.577 123123
+idle
+40.5 tiredness
+0.595 123123
+13.05 tiredness
+0.8695 123123
+entered
+exit
+moving
+jump
+Falling
+moving
+idle
+moving
+entered
+exit
+42.45 tiredness
+0.5755 123123
+40.65 tiredness
+0.5935 123123
+jump
+13.2 tiredness
+0.868 123123
+Falling
+idle
+Falling
+jump
+idle
+Falling
+idle
+entered
+exit
+42.6 tiredness
+0.574 123123
+40.8 tiredness
+0.592 123123
+entered
+13.35 tiredness
+0.8665 123123
+moving
+exit
+idle
+moving
+resting
+42.75 tiredness
+0.5725 123123
+40.95 tiredness
+0.5905 123123
+13.5 tiredness
+0.865 123123
+moving
+entered
+exit
+entered
+idle
+exit
+entered
+exit
+entered
+exit
+42.9 tiredness
+0.571 123123
+41.1 tiredness
+0.589 123123
+13.65 tiredness
+0.8635 123123
+idle
+entered
+exit
+entered
+exit
+moving
+idle
+entered
+entered
+exit
+43.05 tiredness
+0.5695 123123
+41.25 tiredness
+0.5875 123123
+exit
+entered
+exit
+13.8 tiredness
+0.862 123123
+43.2 tiredness
+0.568 123123
+41.4 tiredness
+0.586 123123
+13.95 tiredness
+0.8605 123123
+43.35 tiredness
+0.5665 123123
+41.55 tiredness
+0.5845 123123
+14.1 tiredness
+0.859 123123
+43.5 tiredness
+0.565 123123
+41.7 tiredness
+0.583 123123
+14.25 tiredness
+0.8575 123123
+43.65 tiredness
+0.5635 123123
+41.85 tiredness
+0.5815 123123
+moving
+14.4 tiredness
+0.856 123123
+idle
+moving
+idle
+resting
+43.8 tiredness
+0.562 123123
+42.0 tiredness
+0.58 123123
+14.55 tiredness
+0.8545 123123
+43.95 tiredness
+0.5605 123123
+42.15 tiredness
+0.5785 123123
+14.7 tiredness
+0.853 123123
+44.1 tiredness
+0.559 123123
+42.3 tiredness
+0.577 123123
+14.85 tiredness
+0.8515 123123
+44.25 tiredness
+0.5575 123123
+42.45 tiredness
+0.5755 123123
+15.0 tiredness
+0.85 123123
+44.4 tiredness
+0.556 123123
+42.6 tiredness
+0.574 123123
+15.15 tiredness
+0.8485 123123
+44.55 tiredness
+0.5545 123123
+42.75 tiredness
+0.5725 123123
+15.3 tiredness
+0.847 123123
+44.7 tiredness
+0.553 123123
+42.9 tiredness
+0.571 123123
+15.45 tiredness
+0.8455 123123
+44.85 tiredness
+0.5515 123123
+43.05 tiredness
+0.5695 123123
+15.6 tiredness
+0.844 123123
+moving
+resting
+45.0 tiredness
+0.55 123123
+43.2 tiredness
+0.568 123123
+15.75 tiredness
+0.8425 123123
+45.15 tiredness
+0.5485 123123
+entered
+entered
+exit
+43.35 tiredness
+0.5665 123123
+exit
+15.9 tiredness
+0.841 123123
+entered
+exit
+45.3 tiredness
+0.547 123123
+43.5 tiredness
+0.565 123123
+16.05 tiredness
+0.8395 123123
+300.0max
+900.0min
+45.45 tiredness
+0.5455 123123
+43.65 tiredness
+0.5635 123123
+16.2 tiredness
+0.838 123123
+45.6 tiredness
+0.544 123123
+43.8 tiredness
+0.562 123123
+16.35 tiredness
+0.8365 123123
+45.75 tiredness
+0.5425 123123
+43.95 tiredness
+0.5605 123123
+16.5 tiredness
+0.835 123123
+45.9 tiredness
+0.541 123123
+44.1 tiredness
+0.559 123123
+16.65 tiredness
+0.8335 123123
+idle
+idle
+46.05 tiredness
+0.5395 123123
+44.25 tiredness
+0.5575 123123
+moving
+16.8 tiredness
+0.832 123123
+idle
+46.2 tiredness
+0.538 123123
+44.4 tiredness
+0.556 123123
+16.95 tiredness
+0.8305 123123
+46.35 tiredness
+0.5365 123123
+44.55 tiredness
+0.5545 123123
+17.1 tiredness
+0.829 123123
+46.5 tiredness
+0.535 123123
+44.7 tiredness
+0.553 123123
+17.25 tiredness
+0.8275 123123
+46.65 tiredness
+0.5335 123123
+44.85 tiredness
+0.5515 123123
+17.4 tiredness
+0.826 123123
+46.8 tiredness
+0.532 123123
+45.0 tiredness
+0.55 123123
+17.55 tiredness
+0.8245 123123
+46.95 tiredness
+0.5305 123123
+45.15 tiredness
+0.5485 123123
+17.7 tiredness
+0.823 123123
+47.1 tiredness
+0.529 123123
+45.3 tiredness
+0.547 123123
+17.85 tiredness
+0.8215 123123
+47.25 tiredness
+0.5275 123123
+45.45 tiredness
+0.5455 123123
+18.0 tiredness
+0.82 123123
+moving
+idle
+moving
+idle
+47.4 tiredness
+0.526 123123
+45.6 tiredness
+0.544 123123
+18.15 tiredness
+0.8185 123123
+47.55 tiredness
+0.5245 123123
+moving
+45.75 tiredness
+0.5425 123123
+18.3 tiredness
+0.817 123123
+idle
+idle
+47.7 tiredness
+0.523 123123
+45.9 tiredness
+0.541 123123
+18.45 tiredness
+0.8155 123123

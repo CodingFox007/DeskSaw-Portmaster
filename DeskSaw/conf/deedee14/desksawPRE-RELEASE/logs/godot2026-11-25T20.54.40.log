@@ -1,0 +1,511 @@
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+OpenGL API OpenGL ES 3.2 v1.g29p1-12eac0.d6e9c0f8499d70cc285f3f0ca2ede780 - Compatibility - Using Device: ARM - Mali-G52
+WARNING: Started the engine as `root`/superuser. This is a security risk, and subsystems like audio may not work correctly.
+Set the environment variable `GODOT_SILENCE_ROOT_WARNING` to 1 to silence this warning.
+   at: setup2 (main/main.cpp:3581)
+
+PHYSICS ENGINE 2D: Rapier2D v0.8.32
+ERROR: Required virtual method RapierPhysicsServer2D::_body_set_shape_as_one_way_collision must be overridden before calling.
+   at: _gdvirtual__body_set_shape_as_one_way_collision_call (servers/physics_2d/physics_server_2d_extension.h:312)
+ERROR: Key 'minDialogueTime' is not a string! input widgets are not made for these!
+   at: push_error (core/variant/variant_utility.cpp:1023)
+   GDScript backtrace (most recent call first):
+       [0] _update_state (res://Scripts/ui/widgets/wgInput.gd:35)
+       [1] refresh (res://Scripts/ui/widgets/wgInput.gd:49)
+       [2] _ready (res://Scripts/ui/widgets/wgInput.gd:53)
+ERROR: Key 'maxDialogueTime' is not a string! input widgets are not made for these!
+   at: push_error (core/variant/variant_utility.cpp:1023)
+   GDScript backtrace (most recent call first):
+       [0] _update_state (res://Scripts/ui/widgets/wgInput.gd:35)
+       [1] refresh (res://Scripts/ui/widgets/wgInput.gd:49)
+       [2] _ready (res://Scripts/ui/widgets/wgInput.gd:53)
+ERROR: Signal 'item_selected' is already connected to given callable 'PanelContainer(wgList.gd)::_on_option_button_item_selected' in that object.
+   at: connect (core/object/object.cpp:1562)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://Scripts/ui/widgets/wgList.gd:28)
+scanned for skins. found 3
+ConsoleWindowPanel: initial resize called properly!
+loading expies...
+loading 'id2' (skin: Body)...
+Using 'user://skin/Body/' for new expie's skin
+no skin files found in user://skin/Body/
+LOADED DIALOGUE KEYS: ["EatBad", "EatGood", "EatOk", "EatReject", "Full", "HappyPassive", "LowPassive", "Passive", "THIS IS ALL PLACEHOLDERS!!! FINAL ONE WONT BE THIS BORING! IN THE MEAN TIME HAVE FUN MESSING AROUND WITH THIS", "VeryLowPassive", "beingDragged", "getUp", "getUpPet", "hungry", "lastmoments", "pet", "petOverload", "petReject", "reallySleepy", "screamBIG", "sleepy", "start", "yapCall", "yapEnd", "yapInterrupt", "yapInterruptHard", "yapProgress", "yapReject", "yapRejectResponse", "yapResponse"]
+resting
+300.0max
+900.0min
+22.2 tiredness
+0.778 123123
+loaded id2
+loading 'id3' (skin: Teacup)...
+Falling
+idle
+Using 'user://skin/Teacup/' for new expie's skin
+LOADED DIALOGUE KEYS: ["EatBad", "EatGood", "EatOk", "EatReject", "Full", "HappyPassive", "LowPassive", "Passive", "THIS IS ALL PLACEHOLDERS!!! FINAL ONE WONT BE THIS BORING! IN THE MEAN TIME HAVE FUN MESSING AROUND WITH THIS", "VeryLowPassive", "beingDragged", "getUp", "getUpPet", "hungry", "lastmoments", "pet", "petOverload", "petReject", "reallySleepy", "screamBIG", "sleepy", "start", "yapCall", "yapEnd", "yapInterrupt", "yapInterruptHard", "yapProgress", "yapReject", "yapRejectResponse", "yapResponse"]
+300.0max
+900.0min
+20.55 tiredness
+0.7945 123123
+loaded id3
+Latest version:v0.3.0
+22.35 tiredness
+0.7765 123123
+20.7 tiredness
+0.793 123123
+22.5 tiredness
+0.775 123123
+20.85 tiredness
+0.7915 123123
+moving
+idle
+22.65 tiredness
+0.7735 123123
+21.0 tiredness
+0.79 123123
+resting
+22.8 tiredness
+0.772 123123
+21.15 tiredness
+0.7885 123123
+moving
+22.95 tiredness
+0.7705 123123
+21.3 tiredness
+0.787 123123
+idle
+23.1 tiredness
+0.769 123123
+21.45 tiredness
+0.7855 123123
+moving
+idle
+idle
+moving
+idle
+23.25 tiredness
+0.7675 123123
+21.6 tiredness
+0.784 123123
+23.4 tiredness
+0.766 123123
+21.75 tiredness
+0.7825 123123
+23.55 tiredness
+0.7645 123123
+21.9 tiredness
+0.781 123123
+23.7 tiredness
+0.763 123123
+22.05 tiredness
+0.7795 123123
+23.85 tiredness
+0.7615 123123
+22.2 tiredness
+0.778 123123
+24.0 tiredness
+0.76 123123
+22.35 tiredness
+0.7765 123123
+moving
+24.15 tiredness
+0.7585 123123
+22.5 tiredness
+0.775 123123
+moving
+idle
+idle
+24.3 tiredness
+0.757 123123
+22.65 tiredness
+0.7735 123123
+moving
+moving
+24.45 tiredness
+0.7555 123123
+22.8 tiredness
+0.772 123123
+idle
+idle
+moving
+24.6 tiredness
+0.754 123123
+22.95 tiredness
+0.7705 123123
+idle
+moving
+idle
+24.75 tiredness
+0.7525 123123
+23.1 tiredness
+0.769 123123
+moving
+idle
+24.9 tiredness
+0.751 123123
+23.25 tiredness
+0.7675 123123
+moving
+25.05 tiredness
+0.7495 123123
+idle
+23.4 tiredness
+0.766 123123
+moving
+idle
+25.2 tiredness
+0.748 123123
+moving
+23.55 tiredness
+0.7645 123123
+idle
+25.35 tiredness
+0.7465 123123
+23.7 tiredness
+0.763 123123
+moving
+idle
+25.5 tiredness
+0.745 123123
+23.85 tiredness
+0.7615 123123
+moving
+idle
+25.65 tiredness
+0.7435 123123
+24.0 tiredness
+0.76 123123
+moving
+idle
+25.8 tiredness
+0.742 123123
+24.15 tiredness
+0.7585 123123
+moving
+25.95 tiredness
+0.7405 123123
+24.3 tiredness
+0.757 123123
+idle
+26.1 tiredness
+0.739 123123
+24.45 tiredness
+0.7555 123123
+moving
+idle
+26.25 tiredness
+0.7375 123123
+24.6 tiredness
+0.754 123123
+26.4 tiredness
+0.736 123123
+moving
+24.75 tiredness
+0.7525 123123
+idle
+26.55 tiredness
+0.7345 123123
+24.9 tiredness
+0.751 123123
+moving
+idle
+26.7 tiredness
+0.733 123123
+25.05 tiredness
+0.7495 123123
+moving
+idle
+26.85 tiredness
+0.7315 123123
+pressed geofruit!
+25.2 tiredness
+0.748 123123
+moving
+idle
+pressed geofruit!
+entered
+27.0 tiredness
+0.73 123123
+exit
+25.35 tiredness
+0.7465 123123
+moving
+jump
+Falling
+idle
+entered
+moving
+exit
+idle
+27.15 tiredness
+0.7285 123123
+25.5 tiredness
+0.745 123123
+entered
+exit
+moving
+idle
+27.3 tiredness
+0.727 123123
+25.65 tiredness
+0.7435 123123
+moving
+resting
+27.45 tiredness
+0.7255 123123
+25.8 tiredness
+0.742 123123
+moving
+idle
+idle
+27.6 tiredness
+0.724 123123
+25.95 tiredness
+0.7405 123123
+27.75 tiredness
+0.7225 123123
+26.1 tiredness
+0.739 123123
+27.9 tiredness
+0.721 123123
+26.25 tiredness
+0.7375 123123
+28.05 tiredness
+0.7195 123123
+26.4 tiredness
+0.736 123123
+28.2 tiredness
+0.718 123123
+26.55 tiredness
+0.7345 123123
+moving
+idle
+28.35 tiredness
+0.7165 123123
+26.7 tiredness
+0.733 123123
+moving
+resting
+idle
+28.5 tiredness
+0.715 123123
+26.85 tiredness
+0.7315 123123
+28.65 tiredness
+0.7135 123123
+27.0 tiredness
+0.73 123123
+moving
+idle
+28.8 tiredness
+0.712 123123
+27.15 tiredness
+0.7285 123123
+pressed on FriendShaped @ 'user://skin/FriendShaped/'!
+pressed default!
+moving
+pressed on FriendShaped @ 'user://skin/FriendShaped/'!
+idle
+pressed on PropellerHat @ 'user://skin/PropellerHat/'!
+28.95 tiredness
+0.7105 123123
+27.3 tiredness
+0.727 123123
+pressed on FriendShaped @ 'user://skin/FriendShaped/'!
+pressed on PropellerHat @ 'user://skin/PropellerHat/'!
+29.1 tiredness
+0.709 123123
+27.45 tiredness
+0.7255 123123
+Using 'user://skin/PropellerHat/' for new expie's skin
+LOADED DIALOGUE KEYS: ["EatBad", "EatGood", "EatOk", "EatReject", "Full", "HappyPassive", "LowPassive", "Passive", "THIS IS ALL PLACEHOLDERS!!! FINAL ONE WONT BE THIS BORING! IN THE MEAN TIME HAVE FUN MESSING AROUND WITH THIS", "VeryLowPassive", "beingDragged", "getUp", "getUpPet", "hungry", "lastmoments", "pet", "petOverload", "petReject", "reallySleepy", "screamBIG", "sleepy", "start", "yapCall", "yapEnd", "yapInterrupt", "yapInterruptHard", "yapProgress", "yapReject", "yapRejectResponse", "yapResponse"]
+300.0max
+900.0min
+0.0 tiredness
+1.0 123123
+29.25 tiredness
+0.7075 123123
+27.6 tiredness
+0.724 123123
+0.15 tiredness
+0.9985 123123
+29.4 tiredness
+0.706 123123
+27.75 tiredness
+0.7225 123123
+0.3 tiredness
+0.997 123123
+moving
+idle
+moving
+29.55 tiredness
+0.7045 123123
+27.9 tiredness
+0.721 123123
+idle
+0.45 tiredness
+0.9955 123123
+pressed geofruit!
+pressed geofruit!
+29.7 tiredness
+0.703 123123
+28.05 tiredness
+0.7195 123123
+0.6 tiredness
+0.994 123123
+moving
+jump
+Falling
+moving
+entered
+jump
+moving
+exit
+Falling
+idle
+idle
+jump
+idle
+Falling
+idle
+29.85 tiredness
+0.7015 123123
+28.2 tiredness
+0.718 123123
+entered
+0.75 tiredness
+0.9925 123123
+exit
+idle
+moving
+moving
+idle
+30.0 tiredness
+0.7 123123
+idle
+28.35 tiredness
+0.7165 123123
+0.9 tiredness
+0.991 123123
+moving
+30.15 tiredness
+0.6985 123123
+28.5 tiredness
+0.715 123123
+idle
+1.05 tiredness
+0.9895 123123
+30.3 tiredness
+0.697 123123
+28.65 tiredness
+0.7135 123123
+moving
+1.2 tiredness
+0.988 123123
+idle
+30.45 tiredness
+0.6955 123123
+28.8 tiredness
+0.712 123123
+1.35 tiredness
+0.9865 123123
+moving
+idle
+30.6 tiredness
+0.694 123123
+28.95 tiredness
+0.7105 123123
+1.5 tiredness
+0.985 123123
+moving
+idle
+moving
+moving
+idle
+idle
+30.75 tiredness
+0.6925 123123
+29.1 tiredness
+0.709 123123
+1.65 tiredness
+0.9835 123123
+30.9 tiredness
+0.691 123123
+29.25 tiredness
+0.7075 123123
+1.8 tiredness
+0.982 123123
+moving
+moving
+idle
+idle
+moving
+31.05 tiredness
+0.6895 123123
+29.4 tiredness
+0.706 123123
+idle
+1.95 tiredness
+0.9805 123123
+31.2 tiredness
+0.688 123123
+29.55 tiredness
+0.7045 123123
+moving
+2.1 tiredness
+0.979 123123
+idle
+moving
+31.35 tiredness
+0.6865 123123
+29.7 tiredness
+0.703 123123
+idle
+2.25 tiredness
+0.9775 123123
+moving
+moving
+idle
+idle
+moving
+31.5 tiredness
+0.685 123123
+29.85 tiredness
+0.7015 123123
+idle
+2.4 tiredness
+0.976 123123
+moving
+moving
+idle
+31.65 tiredness
+0.6835 123123
+30.0 tiredness
+0.7 123123
+idle
+2.55 tiredness
+0.9745 123123
+moving
+moving
+idle
+31.8 tiredness
+0.682 123123
+30.15 tiredness
+0.6985 123123
+idle
+moving
+2.7 tiredness
+0.973 123123
+idle
+moving
+31.95 tiredness
+0.6805 123123
+30.3 tiredness
+0.697 123123
+idle
+moving
+2.85 tiredness
+0.9715 123123
+idle
+moving
+Key 'TERMINAL_MAX_FPS_INTERACT_TITLE' [maxFPSInteract] set to '60'
+32.1 tiredness
+0.679 123123

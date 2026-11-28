@@ -1,0 +1,690 @@
+umount: /tmp/weston: not mounted.
+umount: /tmp/godot: not mounted.
+Westonwrap 0.2.7.1
+gptokeyb is running, using it as a kill signal
+[GPTK]: Running in UINPUT output mode.
+/opt/system/Tools/PortMaster/device_info.txt: line 163: warning: command substitution: ignored null byte in input
+# RG353M - dArkOS
+```bash
+DEVICE_INFO_VERSION=0.1.15
+PM_VERSION=2026.06.23-0015
+CFW_NAME=dArkOS
+CFW_VERSION=11172026
+CFW_GLIBC=241
+DEVICE_NAME=RG353M
+DEVICE_CPU=RK3566
+DEVICE_ARCH=aarch64
+DEVICE_RAM=2
+DEVICE_HAS_ARMHF="Y"
+DEVICE_HAS_AARCH64="Y"
+DEVICE_HAS_X86="N"
+DEVICE_HAS_X86_64="N"
+DISPLAY_WIDTH=640
+DISPLAY_HEIGHT=480
+DISPLAY_ORIENTATION=0
+ASPECT_X=4
+ASPECT_Y=3
+ANALOG_STICKS=2
+```
+/opt/system/Tools/PortMaster/control.txt: line 156: /tmp/gamecontrollerdb.txt: Permission denied
+/tmp/weston/westonwrap.sh: line 95: [: : integer expression expected
+Running in aarch64 mode
+Checking if gptokeyb is still running...
+rm: cannot remove '/tmp/fonts': No such file or directory
+rm: cannot remove '/tmp/share': No such file or directory
+System has GBM/DRM support, setting up libgbm and libdrm.
+Setting up Headless backend
+Setting virtual resolution to 640 x 480
+Setting up No-Op renderer
+Setting up Kiosk shell
+Found libGL at /lib/aarch64-linux-gnu/libGL.so.1
+Doesn't seem to be GL4ES, proceeding
+Setting up system Libs
+rm: cannot remove '/tmp/lib': No such file or directory
+Setting up crusty_x11egl
+Prep for CrustyGBM is required...
+Setting up Crusty references
+Setting up XDG_RUNTIME_DIR
+Starting Seatd
+00:00:00.000 [INFO] [seatd/seat.c:39] Created VT-bound seat seat0
+00:00:00.000 [INFO] [seatd/seatd.c:194] seatd started
+Checking if gptokeyb is still running...
+XWAYLAND_LD_LIBRARY_PATH=
+LD_LIBRARY_PATH=:/tmp/weston/lib_aarch64:
+LD_PRELOAD=
+SHELL=/bin/bash
+CFW_GLIBC=241
+CFW_VERSION=11172026
+SUDO_GID=1000
+CRUSTY_LIBGBM=/lib/aarch64-linux-gnu/libgbm.so.1
+DEVICE_HAS_AARCH64=Y
+DEVICE_HAS_ARMHF=Y
+WESTON_DATA_DIR=/tmp/weston/data
+SUDO_COMMAND=/usr/bin/env CRUSTY_SHOW_CURSOR=1 /tmp/weston/westonwrap.sh headless noop kiosk crusty_x11egl XDG_DATA_HOME=/roms2/ports/DeskSaw/conf/ /roms2/ports/DeskSaw/deskSaw040LINUX --resolution 640x480 --rendering-driver opengl3_es --audio-driver ALSA
+DEVICE_ARCH=aarch64
+SUDO_USER=ark
+ESUDOKILL=-sudokill
+weston_shell=kiosk-shell.so
+PWD=/tmp/weston
+controlfolder=/opt/system/Tools/PortMaster
+DEVICE_CPU=RK3566
+LOGNAME=root
+XDG_SESSION_TYPE=x11
+weston_dir=/tmp/weston
+SUDO_HOME=/home/ark
+weston_preload=
+game_dir=/roms2/ports/DeskSaw
+westonmod_dir=/tmp/weston/lib_aarch64/weston
+HOME=/root
+ASPECT_X=4
+ASPECT_Y=3
+LANG=en_US.UTF-8
+ANALOG_STICKS=2
+ESUDOKILL2=-Z
+PM_RESOURCE_DIR=/opt/system/Tools/PortMaster/resources
+CRUSTY_LIBDRM=/lib/aarch64-linux-gnu/libdrm.so
+libweston_dir=/tmp/weston/lib_aarch64/libweston-14
+gllib_path=/tmp/weston/lib_aarch64/graphics/crusty_x11egl/
+CRUSTY_LIBEGL=/lib/aarch64-linux-gnu/libEGL.so
+ESUDO=sudo --preserve-env=SDL_GAMECONTROLLERCONFIG_FILE,DEVICE,param_device,HOTKEY,ANALOGSTICKS,SDL_KMSDRM_ORIENTATION,SDL_KMSDRM_ROTATION
+DISPLAY_WIDTH=640
+DEVICE_NAME=RG353M
+WESTON_HEADLESS_WIDTH=640
+SDL_GAMECONTROLLERCONFIG_FILE=/tmp/gamecontrollerdb.txt
+DEVICE_HAS_X86=N
+DEVICE_INFO_VERSION=0.1.15
+TERM=linux
+GPTOKEYB2=sudo --preserve-env=SDL_GAMECONTROLLERCONFIG_FILE,DEVICE,param_device,HOTKEY,ANALOGSTICKS,SDL_KMSDRM_ORIENTATION,SDL_KMSDRM_ROTATION env LD_PRELOAD=/opt/system/Tools/PortMaster/libinterpose.aarch64.so /opt/system/Tools/PortMaster/gptokeyb2 -Z
+SDL_VIDEO_EGL_DRIVER=libEGL.so
+USER=root
+DISPLAY_ORIENTATION=0
+PYSDL2_DLL_PATH=/usr/lib
+APP_LIBRARY_PATH=/tmp/weston/lib_aarch64/extra_wayland/:/tmp/weston/lib_aarch64
+WESTON_HEADLESS_HEIGHT=480
+gllib_preload=/tmp/weston/lib_aarch64/graphics/crusty_x11egl//libcrusty.so
+PM_PORTNAME=westonwrap
+DISPLAY_HEIGHT=480
+SHLVL=1
+GPTOKEYB=sudo --preserve-env=SDL_GAMECONTROLLERCONFIG_FILE,DEVICE,param_device,HOTKEY,ANALOGSTICKS,SDL_KMSDRM_ORIENTATION,SDL_KMSDRM_ROTATION /opt/system/Tools/PortMaster/gptokeyb -sudokill
+weston_backend=headless
+DEVICE_HAS_X86_64=N
+CRUSTY_LIBSDL=/lib/aarch64-linux-gnu/libSDL2.so
+WESTON_CONFIG=/tmp/weston/weston.ini
+XDG_RUNTIME_DIR=/tmp/weston_runtime
+WESTON_LIBEXEC_DIR=/tmp/weston/libexec
+PM_CAN_MOUNT=Y
+PM_VERSION=2026.06.23-0015
+weston_renderer=--renderer=noop
+DEVICE_RAM=2
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin
+directory=roms2
+PM_FUNCS_VERSION=3
+SUDO_UID=1000
+WESTON_MODULE_MAP=x11-backend.so=/tmp/weston/lib_aarch64/libweston-14/x11-backend.so;wayland-backend.so=/tmp/weston/lib_aarch64/libweston-14/wayland-backend.so;drm-backend.so=/tmp/weston/lib_aarch64/libweston-14/drm-backend.so;headless-backend.so=/tmp/weston/lib_aarch64/libweston-14/headless-backend.so;gl-renderer.so=/tmp/weston/lib_aarch64/libweston-14/gl-renderer.so;kiosk-shell.so=/tmp/weston/lib_aarch64/weston/kiosk-shell.so;desktop-shell.so=/tmp/weston/lib_aarch64/weston/desktop-shell.so;fullscreen-shell.so=/tmp/weston/lib_aarch64/weston/fullscreen-shell.so;xwayland.so=/tmp/weston/lib_aarch64/libweston-14/xwayland.so;
+MAIL=/var/mail/root
+CFW_NAME=dArkOS
+CRUSTY_SHOW_CURSOR=1
+XKB_CONFIG_ROOT=/tmp/share/xkb
+PM_SCRIPTNAME=westonwrap.sh
+OLDPWD=/roms2/ports/DeskSaw
+_=/usr/bin/printenv
+Starting Weston
+./wp_weston: /tmp/weston/lib_aarch64/libxkbcommon.so.0: no version information available (required by /tmp/weston/lib_aarch64/libweston-14.so.0)
+Date: 2026-11-27 CST
+[21:40:42.816] weston 13.0.90
+               https://wayland.freedesktop.org
+               Bug reports to: https://gitlab.freedesktop.org/wayland/weston/issues/
+               Build: 13.0.0-110-g215cceb4+
+[21:40:42.816] Command line: ./wp_weston -c /tmp/weston/weston.ini -B headless --renderer=noop --shell=kiosk-shell.so -i0 -Swayland-5 --xwayland
+[21:40:42.816] OS: Linux, 5.10.226, #1 SMP Wed Oct 7 17:02:47 UTC 2026, aarch64
+[21:40:42.816] Flight recorder: enabled
+[21:40:42.816] warning: XDG_RUNTIME_DIR "/tmp/weston_runtime" is not configured
+correctly.  Unix access mode must be 0700 (current mode is 0755),
+and must be owned by the user UID 0 (current owner is UID 0).
+Refer to your distribution on how to get it, or
+http://www.freedesktop.org/wiki/Specifications/basedir-spec
+on how to implement it.
+[21:40:42.818] Using config file '/tmp/weston/weston.ini'
+[21:40:42.819] Output repaint window is 7 ms maximum.
+[21:40:42.824] Loading module '/tmp/weston/lib_aarch64/libweston-14/headless-backend.so'
+[21:40:42.897] Trying libseat launcher...
+00:00:00.709 [INFO] [seatd/server.c:146] New client connected (pid: 163810, uid: 0, gid: 0)
+00:00:00.709 [INFO] [seatd/seat.c:169] Added client 1 to seat0
+00:00:00.709 [INFO] [seatd/seat.c:459] Opened client 1 on seat0
+[21:40:42.897] [libseat/libseat.c:73] Seat opened with backend 'seatd'
+[21:40:42.897] [libseat/backend/seatd.c:212] Enabling seat
+[21:40:42.897] libseat: session control granted
+[21:40:42.897] 0x7fd8ca8ea0 0x55a2b69c00 0x55a2b74000 seat0 0x7f94beb678
+[21:40:42.917] event2  - adc-keys: not tagged as supported input device
+[21:40:42.931] event2  - not using input device '/dev/input/event2'
+[21:40:42.935] event0  - rk805 pwrkey: is tagged by udev as: Keyboard
+[21:40:42.935] event0  - rk805 pwrkey: device is a keyboard
+[21:40:42.939] event1  - Hynitron cst3xx Touchscreen: is tagged by udev as: Touchscreen
+[21:40:42.941] event1  - Hynitron cst3xx Touchscreen: device is a touch device
+[21:40:42.943] event3  - gpio-keys: is tagged by udev as: Keyboard
+[21:40:42.944] event3  - gpio-keys: device is a keyboard
+[21:40:42.946] event5  - rk-headset: is tagged by udev as: Keyboard
+[21:40:42.946] event5  - rk-headset: device is a keyboard
+[21:40:42.949] event4  - retrogame_joypad: is tagged by udev as: Joystick
+[21:40:42.949] event4  - retrogame_joypad: device is a joystick or a gamepad, ignoring
+[21:40:42.974] event4  - not using input device '/dev/input/event4'
+[21:40:42.976] event6  - Fake Keyboard: is tagged by udev as: Keyboard Mouse
+[21:40:42.977] event6  - Fake Keyboard: device is a pointer
+[21:40:42.977] event6  - Fake Keyboard: device is a keyboard
+[21:40:43.035] libinput: configuring device "rk805 pwrkey".
+[21:40:43.035] Touchscreen - Hynitron cst3xx Touchscreen - /sys/devices/platform/fe5b0000.i2c/i2c-2/2-001a/input/input1/event1
+[21:40:43.035] libinput: configuring device "Hynitron cst3xx Touchscreen".
+[21:40:43.035] input device event1 has no enabled output associated (none named), skipping calibration for now.
+[21:40:43.035] libinput: configuring device "gpio-keys".
+[21:40:43.035] libinput: configuring device "rk-headset".
+[21:40:43.035] libinput: configuring device "Fake Keyboard".
+[21:40:43.035] Registered plugin API 'weston_windowed_output_api_v2' of size 16
+[21:40:43.035] Color manager: no-op
+                 protocol support: no
+[21:40:43.035] Output 'headless' attempts EOTF mode: SDR
+[21:40:43.035] Output 'headless' using color profile: stock sRGB color profile
+[21:40:43.035] associating input device event0 with output headless (none by udev)
+[21:40:43.035] associating input device event1 with output headless (none by udev)
+[21:40:43.036] associating input device event3 with output headless (none by udev)
+[21:40:43.036] associating input device event5 with output headless (none by udev)
+[21:40:43.036] associating input device event6 with output headless (none by udev)
+[21:40:43.036] Output 'headless' enabled with head(s) headless
+[21:40:43.037] Compositor capabilities:
+               arbitrary surface rotation: no
+               screen capture uses y-flip: no
+               cursor planes: no
+               arbitrary resolutions: no
+               view mask clipping: no
+               explicit sync: no
+               color operations: no
+               presentation clock: CLOCK_MONOTONIC_RAW, id 4
+               presentation clock resolution: 0.000000001 s
+[21:40:43.043] Loading module '/tmp/weston/lib_aarch64/weston/kiosk-shell.so'
+[21:40:43.045] Loading module '/tmp/weston/lib_aarch64/libweston-14/xwayland.so'
+[21:40:43.058] Registered plugin API 'weston_xwayland_v3' of size 32
+[21:40:43.058] Registered plugin API 'weston_xwayland_surface_v1' of size 16
+[21:40:43.058] xserver listening on display :0
+Checking if gptokeyb is still running...
+Running your command XDG_DATA_HOME=/roms2/ports/DeskSaw/conf/ /roms2/ports/DeskSaw/deskSaw040LINUX --resolution 640x480 --rendering-driver opengl3_es --audio-driver ALSA
+---------------------------------------------------------------------------------------------------
+Crusty loaded by /roms2/ports/DeskSaw/deskSaw040LINUX
+Started initializing...
+Version 0.4 built on 2025-04-10 22:02:02 with options: X11EGL_FRONTEND SDL2_BACKEND CONTROLLER_HOOK CURSOR CURSOR_X EGL_LOADER SDL_LOADER 
+Initializing EGL Loader
+Done initializing EGL Loader. Hooked functions: 0 / Passed through: 34
+Initializing SDL Loader
+Done initializing SDL Loader. Hooked functions: 0 / Passed through: 18
+Done initializing.
+Initialize godot-rust (API v4.5.stable.official, runtime v4.7.2.stable.mono.official, safeguards balanced)
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+/tmp/weston/lib_aarch64/libX11.so.6: undefined symbol: XSetIOErrorExitHandler
+xkbcommon: ERROR: couldn't find a Compose file for locale "en_US.UTF-8" (mapped to "en_US.UTF-8")
+[21:40:44.622] YO WHAT ::/tmp/weston/lib_aarch64:
+[21:40:44.622] launching 'bin/Xwayland'
+(WW) Option "-listen" for file descriptors is deprecated
+Please use "-listenfd" instead.
+(WW) Option "-listen" for file descriptors is deprecated
+Please use "-listenfd" instead.
+glamor: 'wl_drm' not supported
+Missing Wayland requirements for glamor GBM backend
+Failed to initialize glamor, falling back to sw
+[21:40:44.849] xfixes version: 5.0
+[21:40:44.975] created wm, root 74
+SDL2 Window Resolution: 640 480
+arm_release_ver: g29p1-12eac0, rk_so_ver: 4
+Initializing cursor
+Crusty's SDL2 backend is running with these attributes: 
+Red Size: 8
+Green Size: 8
+Blue Size: 8
+Alpha Size: 8
+Buffer Size: 32
+Double Buffer: 1
+Depth Size: 24
+Stencil Size: 8
+Accum Red Size: 0
+Accum Green Size: 0
+Accum Blue Size: 0
+Accum Alpha Size: 0
+Multisample Buffers: 0
+Multisample Samples: 0
+Context Major Version: 3
+Context Minor Version: 2
+Context Profile Mask: 4
+
+
+
+
+
+Returned 1 configs:
+Config attributes:
+  EGL_BUFFER_SIZE: 32
+  EGL_RED_SIZE: 8
+  EGL_GREEN_SIZE: 8
+  EGL_BLUE_SIZE: 8
+  EGL_ALPHA_SIZE: 8
+  EGL_DEPTH_SIZE: 24
+  EGL_STENCIL_SIZE: 8
+  EGL_SAMPLES: 0
+  EGL_SURFACE_TYPE: 2
+  EGL_RENDERABLE_TYPE: 69
+
+X11 backed surface requested
+OpenGL API OpenGL ES 3.2 v1.g29p1-12eac0.d6e9c0f8499d70cc285f3f0ca2ede780 - Compatibility - Using Device: ARM - Mali-G52
+WARNING: Started the engine as `root`/superuser. This is a security risk, and subsystems like audio may not work correctly.
+Set the environment variable `GODOT_SILENCE_ROOT_WARNING` to 1 to silence this warning.
+     at: setup2 (main/main.cpp:3581)
+
+[92mPHYSICS ENGINE 2D: Rapier2D v0.8.32[39m[0m
+ERROR: Required virtual method RapierPhysicsServer2D::_body_set_shape_as_one_way_collision must be overridden before calling.
+   at: _gdvirtual__body_set_shape_as_one_way_collision_call (servers/physics_2d/physics_server_2d_extension.h:312)
+ERROR: Key 'minDialogueTime' is not a string! input widgets are not made for these!
+   at: push_error (core/variant/variant_utility.cpp:1023)
+   GDScript backtrace (most recent call first):
+       [0] _update_state (res://Scripts/ui/widgets/wgInput.gd:35)
+       [1] refresh (res://Scripts/ui/widgets/wgInput.gd:49)
+       [2] _ready (res://Scripts/ui/widgets/wgInput.gd:53)
+ERROR: Key 'maxDialogueTime' is not a string! input widgets are not made for these!
+   at: push_error (core/variant/variant_utility.cpp:1023)
+   GDScript backtrace (most recent call first):
+       [0] _update_state (res://Scripts/ui/widgets/wgInput.gd:35)
+       [1] refresh (res://Scripts/ui/widgets/wgInput.gd:49)
+       [2] _ready (res://Scripts/ui/widgets/wgInput.gd:53)
+ERROR: Signal 'item_selected' is already connected to given callable 'PanelContainer(wgList.gd)::_on_option_button_item_selected' in that object.
+   at: connect (core/object/object.cpp:1562)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://Scripts/ui/widgets/wgList.gd:28)
+scanned for skins. found 3
+ConsoleWindowPanel: initial resize called properly!
+loading expies...
+loading 'id2' (skin: Body)...
+Using 'user://skin/Body/' for new expie's skin
+no skin files found in user://skin/Body/
+LOADED DIALOGUE KEYS: ["EatBad", "EatGood", "EatOk", "EatReject", "Full", "HappyPassive", "LowPassive", "Passive", "THIS IS ALL PLACEHOLDERS!!! FINAL ONE WONT BE THIS BORING! IN THE MEAN TIME HAVE FUN MESSING AROUND WITH THIS", "VeryLowPassive", "beingDragged", "getUp", "getUpPet", "hungry", "lastmoments", "pet", "petOverload", "petReject", "reallySleepy", "screamBIG", "sleepy", "start", "yapCall", "yapEnd", "yapInterrupt", "yapInterruptHard", "yapProgress", "yapReject", "yapRejectResponse", "yapResponse"]
+300.0max
+900.0min
+47.7 tiredness
+0.523 123123
+loaded id2
+loading 'id3' (skin: Teacup)...
+Using 'user://skin/Teacup/' for new expie's skin
+LOADED DIALOGUE KEYS: ["EatBad", "EatGood", "EatOk", "EatReject", "Full", "HappyPassive", "LowPassive", "Passive", "THIS IS ALL PLACEHOLDERS!!! FINAL ONE WONT BE THIS BORING! IN THE MEAN TIME HAVE FUN MESSING AROUND WITH THIS", "VeryLowPassive", "beingDragged", "getUp", "getUpPet", "hungry", "lastmoments", "pet", "petOverload", "petReject", "reallySleepy", "screamBIG", "sleepy", "start", "yapCall", "yapEnd", "yapInterrupt", "yapInterruptHard", "yapProgress", "yapReject", "yapRejectResponse", "yapResponse"]
+300.0max
+900.0min
+45.9 tiredness
+0.541 123123
+loaded id3
+loading 'id4' (skin: PropellerHat)...
+Using 'user://skin/PropellerHat/' for new expie's skin
+LOADED DIALOGUE KEYS: ["EatBad", "EatGood", "EatOk", "EatReject", "Full", "HappyPassive", "LowPassive", "Passive", "THIS IS ALL PLACEHOLDERS!!! FINAL ONE WONT BE THIS BORING! IN THE MEAN TIME HAVE FUN MESSING AROUND WITH THIS", "VeryLowPassive", "beingDragged", "getUp", "getUpPet", "hungry", "lastmoments", "pet", "petOverload", "petReject", "reallySleepy", "screamBIG", "sleepy", "start", "yapCall", "yapEnd", "yapInterrupt", "yapInterruptHard", "yapProgress", "yapReject", "yapRejectResponse", "yapResponse"]
+300.0max
+900.0min
+18.45 tiredness
+0.8155 123123
+loaded id4
+Latest version:v0.3.0
+47.85 tiredness
+0.5215 123123
+46.05 tiredness
+0.5395 123123
+18.6 tiredness
+0.814 123123
+48.0 tiredness
+0.52 123123
+46.2 tiredness
+0.538 123123
+18.75 tiredness
+0.8125 123123
+moving
+resting
+moving
+moving
+48.15 tiredness
+0.5185 123123
+idle
+46.35 tiredness
+0.5365 123123
+18.9 tiredness
+0.811 123123
+idle
+48.3 tiredness
+0.517 123123
+46.5 tiredness
+0.535 123123
+19.05 tiredness
+0.8095 123123
+idle
+moving
+moving
+idle
+48.45 tiredness
+0.5155 123123
+46.65 tiredness
+0.5335 123123
+19.2 tiredness
+0.808 123123
+48.6 tiredness
+0.514 123123
+46.8 tiredness
+0.532 123123
+19.35 tiredness
+0.8065 123123
+moving
+idle
+idle
+48.75 tiredness
+0.5125 123123
+46.95 tiredness
+0.5305 123123
+19.5 tiredness
+0.805 123123
+moving
+resting
+48.9 tiredness
+0.511 123123
+47.1 tiredness
+0.529 123123
+19.65 tiredness
+0.8035 123123
+ERROR: BUG: Unreferenced static string to 0: *
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: looping
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: servers
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: default_length
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: markers
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _compression
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: Variant
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: @warning_ignore_restore
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: @warning_ignore_start
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: @warning_ignore
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: @export_group
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: @export_category
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: @export_flags
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: @export_node_path
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: @export_range
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: @export_placeholder
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: @export_multiline
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: @export_enum
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: @export
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: @icon
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: @tool
+   at: unref (core/string/string_name.cpp:118)
+Terminated
+ERROR: 125 RID allocations of type 'PN13RichTextLabel4ItemE' were leaked at exit.
+ERROR: 7 RID allocations of type '23NavMeshGeometryParser2D' were leaked at exit.
+ERROR: 6 RID allocations of type '23NavMeshGeometryParser3D' were leaked at exit.
+ERROR: Pages in use exist at exit in PagedAllocator: N12VariantPools11BucketLargeE
+   at: ~PagedAllocator (./core/templates/paged_allocator.h:170)
+ERROR: Pages in use exist at exit in PagedAllocator: N12VariantPools12BucketMediumE
+   at: ~PagedAllocator (./core/templates/paged_allocator.h:170)
+ERROR: Pages in use exist at exit in PagedAllocator: N12VariantPools11BucketSmallE
+   at: ~PagedAllocator (./core/templates/paged_allocator.h:170)
+ERROR: BUG: Unreferenced static string to 0: _mouse_shape_exit
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _mouse_shape_enter
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _mouse_exit
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _mouse_enter
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _input_event
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _value_changed
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _toggled
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _gui_input
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _get_cursor_shape
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _make_custom_tooltip
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _get_drag_data
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _get_tooltip
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _get_minimum_size
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _get_maximum_size
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _has_point
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _intersect_point
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _intersect_ray
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _integrate_forces
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _get_contact_count
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _is_sleeping
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _get_transform
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _get_angular_velocity
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _get_linear_velocity
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _end_sync
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _flush_queries
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _sync
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _step
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _pin_joint_set_param
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _pin_joint_set_flag
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _joint_make_pin
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _joint_disable_collisions_between_bodies
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _joint_set_param
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _joint_clear
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _joint_create
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _body_set_pickable
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _body_set_state_sync_callback
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _body_set_state
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _body_set_param
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _body_set_collision_mask
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _body_set_collision_layer
+   at: unref (core/string/string_name.cpp:118)
+ERROR: The InputMap action "" doesn't exist.
+   at: event_get_action_status (core/input/input_map.cpp:292)
+ERROR: BUG: Unreferenced static string to 0: _body_attach_canvas_instance_id
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _body_attach_object_instance_id
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _body_set_shape_as_one_way_collision
+   at: unref (core/string/string_name.cpp:118)
+ERROR: [panic /home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/godot-core-0.4.5/src/obj/gd.rs:507]  downcast from PhysicsServer2DExtension to RapierPhysicsServer2D failed; instance Gd { id: 5435818227, class: RapierPhysicsServer2D }
+   at: godot_core::private::set_gdext_hook::{{closure}} (/home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/godot-core-0.4.5/src/private.rs:343)
+
+ERROR: BUG: Unreferenced static string to 0: _body_set_shape_disabled
+   at: unref (core/string/string_name.cpp:118)
+Westonwrap 0.2.7.1
+ERROR: BUG: Unreferenced static string to 0: _body_set_shape_transform
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _body_add_shape
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _body_set_mode
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _body_set_space
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _body_create
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _area_set_area_monitor_callback
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _area_set_monitor_callback
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _area_set_pickable
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _area_set_monitorable
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _area_set_collision_mask
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _area_set_transform
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _area_set_param
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _area_attach_canvas_instance_id
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _area_attach_object_instance_id
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _area_set_shape_disabled
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _area_set_shape_transform
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _area_add_shape
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _area_set_space
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _area_create
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _space_get_direct_state
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _space_set_active
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _space_create
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _shape_set_data
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _capsule_shape_create
+   at: unref (core/string/string_name.cpp:118)
+ERROR: godot-rust function call failed: RapierPhysicsServer2D::flush_queries()
+    Reason: function panicked: downcast from PhysicsServer2DExtension to RapierPhysicsServer2D failed; instance Gd { id: 5435818227, class: RapierPhysicsServer2D }
+   at: godot_core::private::handle_fallible_call (/home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/godot-core-0.4.5/src/private.rs:524)
+ERROR: BUG: Unreferenced static string to 0: _rectangle_shape_create
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _circle_shape_create
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _world_boundary_shape_create
+   at: unref (core/string/string_name.cpp:118)
+ERROR: [panic /home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/godot-core-0.4.5/src/obj/gd.rs:507]  downcast from PhysicsServer2DExtension to RapierPhysicsServer2D failed; instance Gd { id: 5435818227, class: RapierPhysicsServer2D }
+   at: godot_core::private::set_gdext_hook::{{closure}} (/home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/godot-core-0.4.5/src/private.rs:343)
+
+ERROR: godot-rust function call failed: RapierPhysicsServer2D::flush_queries()
+    Reason: function panicked: downcast from PhysicsServer2DExtension to RapierPhysicsServer2D failed; instance Gd { id: 5435818227, class: RapierPhysicsServer2D }
+   at: godot_core::private::handle_fallible_call (/home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/godot-core-0.4.5/src/private.rs:524)
+ERROR: BUG: Unreferenced static string to 0: _process_silence
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _get_parameter_list
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _shaped_text_closest_character_pos
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _shaped_text_draw
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _shaped_text_hit_test_position
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _shaped_text_get_carets
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _shaped_text_get_dominant_direction_in_range
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _shaped_text_get_line_breaks
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _initialize
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _exists
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _recognize_path
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _set_path_cache
+   at: unref (core/string/string_name.cpp:118)
+ERROR: BUG: Unreferenced static string to 0: _reset_state
+   at: unref (core/string/string_name.cpp:118)
+ERROR: Pages in use exist at exit in PagedAllocator: N10StringName5_DataE
+   at: ~PagedAllocator (./core/templates/paged_allocator.h:170)
+ERROR: The InputMap action "" doesn't exist.
+   at: event_get_action_status (core/input/input_map.cpp:292)
+ERROR: [panic /home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/godot-core-0.4.5/src/obj/gd.rs:507]  downcast from PhysicsServer2DExtension to RapierPhysicsServer2D failed; instance Gd { id: 5435818227, class: RapierPhysicsServer2D }
+   at: godot_core::private::set_gdext_hook::{{closure}} (/home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/godot-core-0.4.5/src/private.rs:343)
+
+ERROR: godot-rust function call failed: RapierPhysicsServer2D::flush_queries()
+    Reason: function panicked: downcast from PhysicsServer2DExtension to RapierPhysicsServer2D failed; instance Gd { id: 5435818227, class: RapierPhysicsServer2D }
+   at: godot_core::private::handle_fallible_call (/home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/godot-core-0.4.5/src/private.rs:524)
+ERROR: [panic /home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/godot-core-0.4.5/src/obj/gd.rs:507]  downcast from PhysicsServer2DExtension to RapierPhysicsServer2D failed; instance Gd { id: 5435818227, class: RapierPhysicsServer2D }
+   at: godot_core::private::set_gdext_hook::{{closure}} (/home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/godot-core-0.4.5/src/private.rs:343)
+
+ERROR: godot-rust function call failed: RapierPhysicsServer2D::flush_queries()
+    Reason: function panicked: downcast from PhysicsServer2DExtension to RapierPhysicsServer2D failed; instance Gd { id: 5435818227, class: RapierPhysicsServer2D }
+   at: godot_core::private::handle_fallible_call (/home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/godot-core-0.4.5/src/private.rs:524)
+ERROR: [panic /home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/godot-core-0.4.5/src/obj/gd.rs:507]  downcast from PhysicsServer2DExtension to RapierPhysicsServer2D failed; instance Gd { id: 5435818227, class: RapierPhysicsServer2D }
+   at: godot_core::private::set_gdext_hook::{{closure}} (/home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/godot-core-0.4.5/src/private.rs:343)
+
+ERROR: godot-rust function call failed: RapierPhysicsServer2D::flush_queries()
+    Reason: function panicked: downcast from PhysicsServer2DExtension to RapierPhysicsServer2D failed; instance Gd { id: 5435818227, class: RapierPhysicsServer2D }
+   at: godot_core::private::handle_fallible_call (/home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/godot-core-0.4.5/src/private.rs:524)
+ERROR: [panic /home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/godot-core-0.4.5/src/obj/gd.rs:507]  downcast from PhysicsServer2DExtension to RapierPhysicsServer2D failed; instance Gd { id: 5435818227, class: RapierPhysicsServer2D }
+   at: godot_core::private::set_gdext_hook::{{closure}} (/home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/godot-core-0.4.5/src/private.rs:343)
+
+ERROR: godot-rust function call failed: RapierPhysicsServer2D::flush_queries()
+    Reason: function panicked: downcast from PhysicsServer2DExtension to RapierPhysicsServer2D failed; instance Gd { id: 5435818227, class: RapierPhysicsServer2D }
+   at: godot_core::private::handle_fallible_call (/home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/godot-core-0.4.5/src/private.rs:524)
+gptokeyb is running, using it as a kill signal
+ERROR: [panic /home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/godot-core-0.4.5/src/obj/gd.rs:507]  downcast from PhysicsServer2DExtension to RapierPhysicsServer2D failed; instance Gd { id: 5435818227, class: RapierPhysicsServer2D }
+   at: godot_core::private::set_gdext_hook::{{closure}} (/home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/godot-core-0.4.5/src/private.rs:343)
+
+/opt/system/Tools/PortMaster/device_info.txt: line 163: warning: command substitution: ignored null byte in input
+# RG353M - dArkOS
+```bash
+DEVICE_INFO_VERSION=0.1.15
+PM_VERSION=2026.06.23-0015
+CFW_NAME=dArkOS
+CFW_VERSION=11172026
+CFW_GLIBC=241
+DEVICE_NAME=RG353M
+DEVICE_CPU=RK3566
+DEVICE_ARCH=aarch64
+DEVICE_RAM=2
+DEVICE_HAS_ARMHF="Y"
+DEVICE_HAS_AARCH64="Y"
+DEVICE_HAS_X86="N"
+DEVICE_HAS_X86_64="N"
+DISPLAY_WIDTH=640
+DISPLAY_HEIGHT=480
+DISPLAY_ORIENTATION=0
+ASPECT_X=4
+ASPECT_Y=3
+ANALOG_STICKS=2
+```
+/opt/system/Tools/PortMaster/control.txt: line 156: /tmp/gamecontrollerdb.txt: Permission denied
+/tmp/weston/westonwrap.sh: line 95: [: : integer expression expected
+Running in aarch64 mode
+Cleaning up
+(EE) failed to read Wayland events: Broken pipe
+00:00:55.479 [INFO] [seatd/client.c:465] Client disconnected
+pkill: pattern that searches for process name longer than 15 characters will result in zero matches
+Try `pkill -f' option to match against the complete command line.
+rm: cannot remove '/tmp/weston_runtime/wayland-0.lock': No such file or directory
+/opt/system/Tools/PortMaster/funcs.txt: line 140: 163580 Killed                  $GPTOKEYB "deskSaw040LINUX" -c "$GAMEDIR/$gptk_filename"
+/opt/system/Tools/PortMaster/funcs.txt: line 140: 164461 Killed                  $ESUDO pkill -9 -f gptokeyb
+/opt/system/Tools/PortMaster/funcs.txt: line 140: 164468 Killed                  $ESUDO pkill -9 -f gptokeyb2

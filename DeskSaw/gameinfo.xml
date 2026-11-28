@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./DeskSaw.sh</path>
+    <name>DeskSaw</name>
+    <desc>It's true! Experiments from hit games Casualties: Unknown and GunSaw right on your handheld! Spawn them, feed them, throw sawblades at them! Or give them the life they deserve by petting them restlessly. &lt;3</desc>
+    <developer>dee-dee-catorce</developer>
+    <image>./DeskSaw/screenshot.png</image>
+  </game>
+</gameList>
