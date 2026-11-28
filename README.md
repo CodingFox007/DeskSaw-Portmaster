@@ -1,5 +1,5 @@
 # DeskSaw-Portmaster
-This is a port of dee-dee-catorce's DeskSaw project to linux retro handheld devices through Portmaster.
+This is a port of dee-dee-catorce's DeskSaw project (Original Link: https://github.com/dee-dee-catorce/desksaw) to linux retro handheld devices through Portmaster.
 The .sh file is an edited version of the one that comes with the Cubes port, just changed the target files.
 
 ## Notes
