@@ -3,7 +3,7 @@
     "name": "desksaw.zip",
     "items": [
         "DeskSaw.sh",
-        "DeskSaw/"
+        "desksaw/"
     ],
     "items_opt": null,
     "attr": {
@@ -20,9 +20,6 @@
         ],
         "image": {
             "screenshot": "screenshot.png",
-            "covers": [
-                ""
-            ],
             "thumbnail": null,
             "video": null
         },

@@ -82,6 +82,8 @@ $ESUDO mount "$controlfolder/libs/${godot_runtime}.squashfs" "${godot_dir}"
 
 cd "$GAMEDIR"
 
+pm_platform_helper "$GAMEDIR/$BINARY"
+
 $GPTOKEYB "deskSaw040LINUX" -c "$GAMEDIR/$gptk_filename" &
 
 $ESUDO env CRUSTY_SHOW_CURSOR=1 $weston_dir/westonwrap.sh headless noop kiosk crusty_x11egl \
