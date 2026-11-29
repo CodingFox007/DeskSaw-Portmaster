@@ -1,4 +1,6 @@
 #!/bin/bash
+
+# PortMaster preamble
 XDG_DATA_HOME=${XDG_DATA_HOME:-$HOME/.local/share}
 if [ -d "/opt/system/Tools/PortMaster/" ]; then
   controlfolder="/opt/system/Tools/PortMaster"
@@ -58,6 +60,7 @@ fi
 if [[ "$PM_CAN_MOUNT" != "N" ]]; then
     $ESUDO umount "${godot_dir}"
 fi
+$ESUDO mount "$controlfolder/libs/${godot_runtime}.squashfs" "${godot_dir}"
 
 
 cd "$GAMEDIR"
@@ -110,5 +113,6 @@ $GAMEDIR/deskSaw040LINUX \
 $ESUDO $weston_dir/westonwrap.sh cleanup
 if [[ "$PM_CAN_MOUNT" != "N" ]]; then
     $ESUDO umount "${weston_dir}"
+    $ESUDO umount "${godot_dir}"
 fi
 pm_finish
