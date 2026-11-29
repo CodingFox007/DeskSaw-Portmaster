@@ -1,6 +1,4 @@
 #!/bin/bash
-
-# PortMaster preamble
 XDG_DATA_HOME=${XDG_DATA_HOME:-$HOME/.local/share}
 if [ -d "/opt/system/Tools/PortMaster/" ]; then
   controlfolder="/opt/system/Tools/PortMaster"
@@ -45,23 +43,6 @@ if [[ "$PM_CAN_MOUNT" != "N" ]]; then
     $ESUDO umount "${weston_dir}"
 fi
 $ESUDO mount "$controlfolder/libs/${weston_runtime}.squashfs" "${weston_dir}"
-
-# Mount Godot runtime
-godot_dir=/tmp/godot
-$ESUDO mkdir -p "${godot_dir}"
-if [ ! -f "$controlfolder/libs/${godot_runtime}.squashfs" ]; then
-  if [ ! -f "$controlfolder/harbourmaster" ]; then
-    pm_message "This port requires the latest PortMaster to run, please go to https://portmaster.games/ for more info."
-    sleep 5
-    exit 1
-  fi
-  $ESUDO $controlfolder/harbourmaster --quiet --no-check runtime_check "${godot_runtime}.squashfs"
-fi
-if [[ "$PM_CAN_MOUNT" != "N" ]]; then
-    $ESUDO umount "${godot_dir}"
-fi
-$ESUDO mount "$controlfolder/libs/${godot_runtime}.squashfs" "${godot_dir}"
-
 
 cd "$GAMEDIR"
 
@@ -113,6 +94,5 @@ $GAMEDIR/deskSaw040LINUX \
 $ESUDO $weston_dir/westonwrap.sh cleanup
 if [[ "$PM_CAN_MOUNT" != "N" ]]; then
     $ESUDO umount "${weston_dir}"
-    $ESUDO umount "${godot_dir}"
 fi
 pm_finish
