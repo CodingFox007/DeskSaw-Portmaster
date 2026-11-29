@@ -1,5 +1,4 @@
 #!/bin/bash
-# PORTMASTER: desksaw.zip, desksaw.sh
 
 # PortMaster preamble
 XDG_DATA_HOME=${XDG_DATA_HOME:-$HOME/.local/share}
@@ -79,6 +78,23 @@ if [[ -f "$ARCHIVE_FILE" ]]; then
     $ESUDO rm -f "$ARCHIVE_FILE"
 elif [[ ! -f "$GAMEDIR/data_StartingOver_linuxbsd_arm64/GodotSharp.dll" ]]; then
     pm_message "No game data found and $ARCHIVE_FILE is missing. Reinstall the port."
+    sleep 5
+    exit 1
+fi
+
+# Extract conf and skin data
+CONF_SKIN_FILE="conf.skins.tar.gz"
+
+if [[ -f "$CONF_SKIN_FILE" ]]; then
+    pm_message "Extracting config and skin data, this can take a few minutes..." --title "Please wait"
+    if ! gunzip -c "$CONF_SKIN_FILE" | tar --no-same-owner -xf -; then
+        pm_message "Could not extract $CONF_SKIN_FILE. Check that there is enough free space, then launch again."
+        sleep 5
+        exit 1
+    fi
+    $ESUDO rm -f "$CONF_SKIN_FILE"
+elif [[ ! -f "$GAMEDIR/conf/deedee14/desksawPRE-RELEASE/CONFIG.json" ]]; then
+    pm_message "No game data found and $CONF_SKIN_FILE is missing. Reinstall the port."
     sleep 5
     exit 1
 fi
