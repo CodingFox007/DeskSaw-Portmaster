@@ -26,7 +26,6 @@
         "rtr": true,
         "exp": false,
         "runtime": [
-            "godot_4.7.1.squashfs",
             "weston_pkg_0.2.squashfs"
         ],
         "store": [],
