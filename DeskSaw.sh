@@ -15,7 +15,6 @@ get_controls
 
 # Adjust these to your paths and desired godot version
 GAMEDIR=/$directory/ports/desksaw
-godot_runtime="godot_4.7.1"
 godot_executable="godot471.$DEVICE_ARCH"
 pck_filename="deskSaw040LINUX.pck"
 gptk_filename="desksaw.gptk"
