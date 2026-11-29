@@ -16,22 +16,6 @@ source $controlfolder/control.txt
 [ -f "${controlfolder}/mod_${CFW_NAME}.txt" ] && source "${controlfolder}/mod_${CFW_NAME}.txt"
 get_controls
 
-#Extract game data
-ARCHIVE_FILE="gamedata.tar.gz"
-if [[ -f "$ARCHIVE_FILE" ]]; then
-    pm_message "Extracting game data, this can take a few minutes..." --title "Please wait"
-    if ! gunzip -c "$ARCHIVE_FILE" | tar --no-same-owner -xf -; then
-        pm_message "Could not extract $ARCHIVE_FILE. Check that there is enough free space, then launch again."
-        sleep 5
-        exit 1
-    fi
-    $ESUDO rm -f "$ARCHIVE_FILE"
-elif [ ! -f 'data_StartingOver_linuxbsd_arm64/<some-known-file>' ]; then
-    pm_message "No game data found and $ARCHIVE_FILE is missing. Reinstall the port."
-    sleep 5
-    exit 1
-fi
-
 # Adjust these to your paths and desired godot version
 GAMEDIR=/$directory/ports/desksaw
 godot_runtime="godot_4.7.1"
@@ -81,6 +65,26 @@ $ESUDO mount "$controlfolder/libs/${godot_runtime}.squashfs" "${godot_dir}"
 
 
 cd "$GAMEDIR"
+
+# Extract game data
+ARCHIVE_FILE="gamedata.tar.gz"
+
+if [[ -f "$ARCHIVE_FILE" ]]; then
+    pm_message "Extracting game data, this can take a few minutes..." --title "Please wait"
+
+    if ! gunzip -c "$ARCHIVE_FILE" | tar --no-same-owner -xf -; then
+        pm_message "Could not extract $ARCHIVE_FILE. Check that there is enough free space, then launch again."
+        sleep 5
+        exit 1
+    fi
+
+    $ESUDO rm -f "$ARCHIVE_FILE"
+
+elif [[ ! -f "$GAMEDIR/data_StartingOver_linuxbsd_arm64/GodotSharp.dll" ]]; then
+    pm_message "No game data found and $ARCHIVE_FILE is missing. Reinstall the port."
+    sleep 5
+    exit 1
+fi
 
 pm_platform_helper "$GAMEDIR/$BINARY"
 
