@@ -34,15 +34,5 @@
         "reqs": [],
         "arch": [],
         "min_glibc": "2.35"
-    },
-    "files": {
-        "DeskSaw.sh": "DeskSaw.sh",
-        "port.json": "DeskSaw/port.json",
-        "DeskSaw/": "DeskSaw/"
-    },
-    "status": {
-        "source": "Unknown",
-        "md5": null,
-        "status": "Installed"
     }
 }
